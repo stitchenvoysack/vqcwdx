@@ -1,0 +1,40 @@
+{
+  "name": "discord-novabot",
+  "version": "1.0.0",
+  "description": "All-in-one Discord bot: moderation, leveling, tickets, giveaways, starboard, automod and more.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "check": "node scripts/check.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "moderation",
+    "leveling",
+    "tickets",
+    "giveaways"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yo9sefbest/Discord-Novabot.git"
+  },
+  "author": "Yousef Anwar",
+  "bugs": {
+    "url": "https://github.com/Yo9sefbest/Discord-Novabot/issues"
+  },
+  "homepage": "https://github.com/Yo9sefbest/Discord-Novabot#readme"
+}
